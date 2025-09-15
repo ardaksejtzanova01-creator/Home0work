@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | NFT preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body{
+      background-color: hsl(217, 54%, 11%);
+      width: 700px;
+      margin-left: 400px;
+    
+    }
+    
+    
+  .container{
+    background-color:hsl(215, 32%, 27%);
+    width: 500px;
+    border-radius: 50px;
+    height: 800px;
+
+  
+   }
+   .picture{
+    width: 450px;
+    border-radius: 50px;
+    object-fit: cover;
+    padding: 25px;
+  }
+  .Eguilibrim{
+    color: rgb(255, 255, 255);
+    margin-left: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  .word{
+    color: hsl(215, 51%, 70%);
+    margin-left: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  .img{
+   display: flex;
+   justify-content: start;
+   gap: 10px;
+   margin-left: 10px;
+  
+  }
+  .day{
+    display: flex;
+    justify-content: end;
+    height: 30px;
+    align-items: center;
+    padding-top: 1px;
+    border-top: 2px solid hsl(215, 51%, 70%) ;
+  }
+  .eth{
+    color:hsl(178, 100%, 50%) ;
+  }
+
+
+
+
+
+
+  </style>
+</head>
+<body>
+  
+    <div class="container">
+    <div>
+    <img class="picture" src="images/image-equilibrium.jpg" alt="picture">
+    </div>
+    <h3 class="Eguilibrim">Equilibrium #3429</h3>
+    <p class="word">Our Equilibrium collection promotes balance and calm.</p>
+    <div class="img">
+      <img  src="images/icon-ethereum.svg">
+      <h3 class="eth"> 0.041 ETH </h3>
+    </div>
+    <div class="day">
+      <img src="images/icon-clock.svg" alt="clock">
+      <p>  3 days left</p>
+    </div>
+    <div class="avatar">
+      <img  crs="images/image-avatar" alt="Avatar">
+      <p>Creation of <b>Jules Wyvern</b></p>
+    </div>
+  </div>
+
+  
+
+  
+  
+</body>
+</html>
